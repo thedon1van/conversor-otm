@@ -9,7 +9,10 @@ description = "Conversor de unidades para Operaciones de Transferencia de Masa (
 readme = "README.md"
 requires-python = ">=3.9"
 license = { text = "MIT" }
-authors = [{ name = "Ivan Raya", email = "ivan.raya@umich.mx" }]
+authors = [
+    { name = "Claret Fernandez D." },       # idea original del proyecto
+    { name = "Ivan Raya", email = "ivan.raya@umich.mx" },  # implementacion
+]
 keywords = ["unidades", "conversion", "ingenieria-quimica", "otm"]
 classifiers = [
     "Programming Language :: Python :: 3",

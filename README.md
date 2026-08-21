@@ -227,10 +227,21 @@ sobre unidades ambiguas:
 
 ---
 
-## Autor
+## Autoría
 
-Iván Raya — Ingeniería Química, UMSNH.
-Primer proyecto de portafolio en Python.
+Proyecto de equipo — Ingeniería Química, UMSNH.
+
+| | |
+|---|---|
+| **Idea original** | Claret Fernández D. |
+| **Implementación** | Iván Raya |
+
+La propuesta del proyecto —un conversor especializado en Operaciones de
+Transferencia de Masa, en vez de un conversor genérico— es de Claret
+Fernández D. El desarrollo en Python lo realizó Iván Raya.
+
+Parte del código de la versión 1.0.0 se generó con asistencia de Claude
+(Anthropic).
 
 ## Licencia
 
