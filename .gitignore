@@ -1,5 +1,12 @@
 venv/
-_pycache_/
+__pycache__/
 *.pyc
+*.egg-info/
+build/
+dist/
+.pytest_cache/
 .vscode/
 Thumbs.db
+CLAUDE.md
+factores_conversion.txt
+Entrega/
